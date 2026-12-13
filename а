@@ -1,0 +1,13 @@
+with open("README.md", "w", encoding="utf-8") as f:
+    print("# Домашнее задание 1", file=f)
+    print("", file=f)
+    print("Здравствуйте, уважаемый преподаватель!", file=f)
+    print("", file=f)
+    print("Меня зовут Фахри.", file=f)
+    print("Я выполнил домашнее задание по теме 'Введение в Git и использование GitHub'.", file=f)
+    print("", file=f)
+    print("Я установил Git, клонировал репозиторий, создал виртуальную среду", file=f)
+    print("и сделал свой первый коммит.", file=f)
+    print("", file=f)
+    print("С уважением,", file=f)
+    print("Фахри", file=f)
